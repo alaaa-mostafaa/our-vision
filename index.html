@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>our-vision</title>
+<meta name="claude:search" content="A shared scrapbook and vision board for two people, drawn in crayon with vintage flower cut-outs. Each person has half of an open book: they pin photos, notes and stickers, list things they want to do, send each other flowers and letters, and play songs on a little CD player. Also a couples journal, dream board or shared bucket list.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><link rel="icon" href="art/s-heart.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Emilys+Candy&family=Mali:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div><h1>our-vision</h1><p id="day"></p></div>
+  <div class="row"><button id="kiss" class="btn pink"><img src="art/s-heart.webp" alt="">Send a kiss</button><button id="us" class="btn">Names &amp; date</button></div>
+</header>
+<p id="banner" role="status" hidden></p>
+<main>
+  <nav id="tabs" aria-label="Book sections"></nav>
+  <div id="flip" class="row" aria-label="Which half to show"></div>
+  <div id="book"><section class="page" id="left"></section><div id="rings" aria-hidden="true"></div><section class="page" id="right"></section></div>
+  <div id="tray"></div>
+</main>
+<footer>Flowers cut from Pierre-Joseph Redouté’s <i>Choix des plus belles fleurs</i>, 1827 (public domain). Stickers drawn for this book.</footer>
+<div id="toast" role="status" hidden><span></span><button class="btn">Undo</button></div>
+<dialog id="dlg"><form id="form" method="dialog"></form></dialog>
+<div id="sky" aria-hidden="true"></div>
+<video id="vid" playsinline hidden></video>
+<script src="config.js"></script><script src="supabase.js"></script><script src="cloud.js"></script>
+<script src="tunes.js"></script><script src="app.js"></script>
+</body></html>
